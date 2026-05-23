@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/">
+    <channel>
+        <title>All In One Mac Updates</title>
+        <link>https://raw.githubusercontent.com/ewanmiller/AIOM-Public/main/appcast.xml</link>
+        <description>Most recent updates for All In One Mac.</description>
+        <language>en</language>
+        <item>
+            <title>Version 0.9.27 Beta</title>
+            <sparkle:releaseNotesLink>
+                https://github.com/ewanmiller/AIOM-Public/releases/tag/v0.9.27
+            </sparkle:releaseNotesLink>
+            <pubDate>Sat, 23 May 2026 12:00:00 +0100</pubDate>
+            <enclosure 
+                url="https://github.com/ewanmiller/AIOM-Public/releases/download/v0.9.27/AIOM-0.9.27.dmg"
+                sparkle:version="0.9.27"
+                sparkle:shortVersionString="1.0"
+                length="5770271"
+                type="application/octet-stream"
+                sparkle:edSignature="hJsjn85vTbnRr9xegT+sQN+PWmLFdKl+3P72QkLNcC2Sr4o0DEw0xyieaxqqYpL7iGAaqsOyAKJ4b8WV5Lr9Cw==" />
+        </item>
+    </channel>
+</rss>
